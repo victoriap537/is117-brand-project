@@ -169,3 +169,17 @@ One of the central ideas highlighted in the React documentary is separating a we
 
 * **Components (Reusable UI Pieces):** On our white T-shirt storefront, elements like the **Size Selector Button Group** (`S`, `M`, `L`, `XL`), the **Bundle Option Card** (Single Tee vs. 3-Pack), and the **Shopping Bag Summary** act as self-contained components. Instead of duplicating HTML for every size or bundle option, each component defines a clean, consistent layout that can be reused across the page.
 * **State (Changing Shopper Data):** State represents the live data that changes as Maya interacts with the store—specifically `selectedSize` (e.g., `"M"`), `selectedBundle` (e.g., `"3-Pack"`), and `bagItems`. Whenever Maya clicks a new size or switches from a single shirt to a 3-pack, that state updates, which immediately triggers the active button highlight, recalculates the subtotal, and updates the shopping bag counter.
+
+### 4. Quality Checks, Privacy Protection & Analytics Plan
+
+* **Keyboard Accessibility Check:** Navigate the entire page using only the `Tab`, `Shift+Tab`, and `Enter`/`Space` keys (without touching a mouse or trackpad). Confirm that every size button, bundle option, "Add to Bag" button, and demo checkout control shows a clear visible focus ring and activates properly.
+* **Phone Viewport Check:** Open browser DevTools (or a physical smartphone) set to a 375px mobile width. Confirm there is no horizontal scrolling, product photography fits cleanly above the fold, and tap targets (size and bundle buttons) have enough spacing to tap accurately with a thumb.
+* **Protecting Private Data:** Because this is a static demo storefront on GitHub Pages, checkout uses pre-filled or fictional demo buyer details and never collects real credit card numbers, passwords, or home addresses. All demo order state is stored strictly in the user's local browser (`localStorage`) rather than transmitted over external servers.
+* **One Metric Worth Measuring & Tool:**
+  * *Metric:* **Bundle Selection Rate**—the percentage of shoppers who select the 3-Pack bundle ($54) versus a Single Tee ($22) before clicking "Add to Bag." This directly tests whether our honest multi-buy pricing persuades Maya.
+  * *Planned Tool:* **Plausible Analytics** (a lightweight, privacy-friendly analytics tool) using custom goal events (`Select_3Pack` vs. `Select_Single`) without invasive tracking cookies.
+
+### 5. Peer Feedback Revision Log
+
+* **Peer Review Exercise:** Shared User Story #2 (*Select Size & Bundle Quantity*) and User Story #4 (*Complete Demo Checkout & Keep Confirmation After Reload*) with a classmate to walk through how each test is verified.
+* **Feedback & Plan Revision:** My classmate noted that simply saying *"reloading brings back the confirmation"* did not specify what happens if a shopper wants to start a new order afterward. Based on that feedback, I updated our plan to include a **"Clear / Start New Demo Order"** reset check so shoppers can test multiple checkouts cleanly without manually clearing browser storage.
