@@ -142,3 +142,23 @@ We are targeting **Position A** and **Persona 1 ("Maya")**. Our website layout u
 
 #### Choice of Tools
 We chose **semantic HTML, modern CSS, and vanilla JavaScript hosted on GitHub Pages**. Because our store uses a focused product catalog and demo checkout, standard web tools keep the site fast, lightweight, easy to inspect for accessibility, and simple to deploy directly from our repository without complex server overhead.
+
+### 2. User Stories & Demo Checkout Persistence
+
+#### User Stories & Acceptance Checks
+1. **Verify Fabric & Fit Before Buying:**
+   * *Story:* As Maya (a college student), I want to view exact cotton weight (GSM) and student model height/size details next to the shirt so I know it won't be see-through or shrink awkwardly.
+   * *How I'll Tell It Works:* The fabric spec table and model fit note are immediately visible on the product card without scrolling through hidden tabs.
+2. **Select Size & Bundle Quantity:**
+   * *Story:* As Maya, I want to pick my size (S–XL) and choose between a single tee ($22) or a 3-pack bundle ($54) so I can save money on everyday basics.
+   * *How I'll Tell It Works:* Clicking a size button visually highlights the active size, and selecting the 3-pack updates the displayed unit price and subtotal immediately.
+3. **Add to Bag & Review Cart:**
+   * *Story:* As Maya, I want to add my selected tee to a shopping bag and see a clear breakdown of items and total cost with zero surprise fees.
+   * *How I'll Tell It Works:* Clicking "Add to Bag" updates the bag counter and opens/updates the order summary showing the exact size, quantity, and final total.
+4. **Complete Demo Checkout & Keep Confirmation After Reload:**
+   * *Story:* As Maya, I want to submit a demo order and still see my order reference number and total if I accidentally refresh the page.
+   * *How I'll Tell It Works:* Clicking "Place Demo Order" displays a unique confirmation number and total, and reloading the browser tab brings back that exact same confirmation screen.
+
+#### How Demo Checkout Saves & Restores Orders on GitHub Pages
+* **Saving the Order (`localStorage.setItem`):** Since GitHub Pages does not have a backend server, clicking "Place Demo Order" uses JavaScript to generate a demo reference ID (e.g., `ORD-8492`) and bundles the selected size, bundle quantity, and total price into a JavaScript object. It converts that object into a text string using `JSON.stringify()` and saves it to the browser's `localStorage` under a key like `is117_last_order`.
+* **Restoring After Reload (`localStorage.getItem`):** When the page loads or refreshes, an initialization function checks `localStorage.getItem('is117_last_order')`. If saved order data exists, JavaScript parses it back into an object with `JSON.parse()` and automatically renders the exact same order reference number and total back onto the confirmation banner.
