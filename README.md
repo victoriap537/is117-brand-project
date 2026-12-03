@@ -120,3 +120,25 @@ We are targeting **Position A** and **Persona 1 ("Maya")**. Our website layout u
 #### Honest Persuasion Strategy
 - **Transparent Specifications:** Clear fabric details (100% breathable cotton weight), sizing charts with model measurements, and straightforward care instructions.
 - **No Deceptive Tactics:** Eliminating false urgency triggers (no fake countdown timers, aggressive pop-up overlays, or hidden fees at checkout) to build authentic customer trust.
+
+
+## IS117 T-Shirt Plan
+
+### 1. Shopper, Brand Promise, Design Comparison & Tools
+
+* **Chosen Shopper:** **Maya the College Student** — wants affordable, comfortable, high-quality white tees for everyday campus layering without overpaying or guessing on sizing.
+* **Brand Promise:** Crisp, durable 100% cotton everyday essentials priced honestly for students, with zero hidden fees or misleading sales tactics.
+* **Store Look:** High-contrast monochromatic layout (pure white background, dark charcoal typography) with bright, natural-light studio photography so fabric drape and fit are immediately clear.
+* **Two Honest Ways to Persuade:**
+  1. **Transparent Fabric & Fit Specs:** Displaying exact cotton weight (GSM), shrinkage expectations, and real student model heights/sizes directly beside the size selector.
+  2. **Honest Multi-Buy Pricing:** Showing clear unit pricing and straightforward bundle savings (e.g., 3-pack discount) with no fake countdown timers or artificial low-stock warnings.
+
+#### Comparing Two Design Directions
+| Feature | Design A: Minimalist Everyday Grid (Chosen) | Design B: Editorial Lifestyle Lookbook |
+| :--- | :--- | :--- |
+| **Inspiration** | Hollister & Uniqlo | Free People & PacSun |
+| **Layout** | Clean product card at top, immediate size/bundle selector, clear spec table. | Full-screen artistic photos, heavy scrolling stories, subtle buy buttons. |
+| **Why It Works / Fails for Maya** | **Chosen:** Lets busy students check fit, fabric weight, and bundle pricing in seconds on mobile or desktop. | **Rejected:** Looks stylish, but hides practical sizing and pricing details behind too much scrolling. |
+
+#### Choice of Tools
+We chose **semantic HTML, modern CSS, and vanilla JavaScript hosted on GitHub Pages**. Because our store uses a focused product catalog and demo checkout, standard web tools keep the site fast, lightweight, easy to inspect for accessibility, and simple to deploy directly from our repository without complex server overhead.
