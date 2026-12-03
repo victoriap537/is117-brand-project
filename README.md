@@ -162,3 +162,10 @@ We chose **semantic HTML, modern CSS, and vanilla JavaScript hosted on GitHub Pa
 #### How Demo Checkout Saves & Restores Orders on GitHub Pages
 * **Saving the Order (`localStorage.setItem`):** Since GitHub Pages does not have a backend server, clicking "Place Demo Order" uses JavaScript to generate a demo reference ID (e.g., `ORD-8492`) and bundles the selected size, bundle quantity, and total price into a JavaScript object. It converts that object into a text string using `JSON.stringify()` and saves it to the browser's `localStorage` under a key like `is117_last_order`.
 * **Restoring After Reload (`localStorage.getItem`):** When the page loads or refreshes, an initialization function checks `localStorage.getItem('is117_last_order')`. If saved order data exists, JavaScript parses it back into an object with `JSON.parse()` and automatically renders the exact same order reference number and total back onto the confirmation banner.
+
+### 3. React Documentary Concept Applied to Our Storefront
+
+One of the central ideas highlighted in the React documentary is separating a webpage's visual structure into reusable **Components** and driving interactive updates through **State**—so the interface automatically reflects user choices without manually rewriting the whole page.
+
+* **Components (Reusable UI Pieces):** On our white T-shirt storefront, elements like the **Size Selector Button Group** (`S`, `M`, `L`, `XL`), the **Bundle Option Card** (Single Tee vs. 3-Pack), and the **Shopping Bag Summary** act as self-contained components. Instead of duplicating HTML for every size or bundle option, each component defines a clean, consistent layout that can be reused across the page.
+* **State (Changing Shopper Data):** State represents the live data that changes as Maya interacts with the store—specifically `selectedSize` (e.g., `"M"`), `selectedBundle` (e.g., `"3-Pack"`), and `bagItems`. Whenever Maya clicks a new size or switches from a single shirt to a 3-pack, that state updates, which immediately triggers the active button highlight, recalculates the subtotal, and updates the shopping bag counter.
