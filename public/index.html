@@ -7,7 +7,7 @@
       name="description"
       content="Pixis imagines a calm everyday white T-shirt with one colorful detail. Concept art for the IS117 Brand Studio."
     />
-    <title>Pixis — a little unexpected up close</title>
+    <title>Pixis — Version A (Everyday Grid)</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
     <script src="shop.js" defer></script>
@@ -16,11 +16,11 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <aside class="brand-banner" aria-label="Pixis brand promise">
       <span
-        ><strong>Pixis.</strong> A calm everyday look, with one detail that
-        stands out.</span
+        ><strong>Pixis · Version A.</strong> A calm everyday look, with one
+        detail that stands out.</span
       >
-      <a href="styleguide.html"
-        >See the live guide <span aria-hidden="true">↗</span></a
+      <a href="./version-b/"
+        >Switch to Version B (Editorial) <span aria-hidden="true">↗</span></a
       >
     </aside>
     <header class="site-header wrap">
@@ -34,7 +34,8 @@
         /><span class="brand-name">Pixis</span></a
       >
       <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link" href="index.html" aria-current="page">Shop</a>
+        <a class="nav-link" href="index.html" aria-current="page">Version A</a>
+        <a class="nav-link" href="./version-b/">Version B</a>
         <a class="nav-link" href="styleguide.html">Style guide</a>
         <a class="nav-link" href="studio.html"
           >Studio <span aria-hidden="true">↗</span></a
@@ -49,7 +50,7 @@
       <section class="product-section wrap" aria-labelledby="product-title">
         <figure class="product-visual">
           <div class="visual-label">
-            <span>Pixis / concept artwork</span><span>White tee / 001</span>
+            <span>Pixis / Version A</span><span>White tee / 001</span>
           </div>
           <div class="shirt-stage">
             <img
@@ -82,88 +83,25 @@
         </figure>
         <div class="product-information">
           <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> Pixis / concept
-            only
+            <span class="status-dot" aria-hidden="true"></span> Pixis / Version A
           </p>
           <h1 id="product-title">
             Easygoing at a glance. A little unexpected up close.
           </h1>
           <p class="product-intro">
-            A calm everyday look, with one small colorful detail.
+            100% combed cotton (210 GSM) everyday white tee priced honestly for
+            campus wear.
           </p>
-          <p class="muted product-description">
-            The same white T-shirt, imagined for a casual cafe meetup. The
-            artwork is an illustration, not a product photograph.
-          </p>
-          <fieldset class="style-preference" id="style-preference">
-            <legend>What would you like to see?</legend>
-            <label>
-              <input type="radio" name="style-preference" value="relaxed" />
-              <span>Keep it relaxed</span>
-            </label>
-            <label>
-              <input type="radio" name="style-preference" value="detail" />
-              <span>Show me the graphic detail</span>
-            </label>
-          </fieldset>
-          <div
-            class="preference-result"
-            id="preference-result"
-            aria-live="polite"
-            aria-atomic="true"
-            hidden
-          >
-            <p class="preference-note" data-preference-panel="relaxed" hidden>
-              The white shirt stays the main visual, with its small
-              navy-and-yellow concept mark as an accent.
-            </p>
-            <div data-preference-panel="detail" hidden>
-              <figure class="detail-callout">
-                <div class="detail-zoom-window" aria-hidden="true">
-                  <div class="detail-zoom-scene">
-                    <img
-                      src="assets/white-shirt.svg"
-                      alt=""
-                      width="800"
-                      height="880"
-                    />
-                    <img
-                      class="detail-zoom-mark"
-                      src="assets/shirt-mark.svg"
-                      alt=""
-                      width="120"
-                      height="96"
-                    />
-                  </div>
-                </div>
-                <figcaption>
-                  <span class="detail-callout-label">Symbol / close-up</span>
-                  <span
-                    >Cropped from the shirt illustration to show the symbol in
-                    place.</span
-                  >
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-          <aside class="styling-tip" aria-labelledby="styling-tip-title">
-            <p class="styling-tip-label" id="styling-tip-title">
-              Free styling idea / no sign-up
-            </p>
-            <p>
-              For this navy-and-yellow concept, echo one shade in an accessory
-              to make the look feel intentional while keeping it relaxed.
-            </p>
-          </aside>
           <div class="price-row">
             <p class="price">$28 <span>USD</span></p>
             <span class="micro-label">Fictional demo price</span>
           </div>
+
           <form id="product-form" class="product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
               <legend>Choose a size</legend>
               <p id="size-help" class="field-help">
-                Demo sizes: S, M, L, and XL.
+                Demo sizes: S, M, L, and XL (Model is 5'9" wearing M).
               </p>
               <div class="size-options">
                 <label class="size-option"
@@ -191,22 +129,36 @@
                 Choose a size before adding the shirt to your demo bag.
               </p>
             </fieldset>
+
+            <div style="margin-top: 1rem">
+              <label for="quantity-input"><strong>Quantity</strong></label>
+              <input
+                id="quantity-input"
+                name="quantity"
+                type="number"
+                min="1"
+                max="20"
+                value="1"
+                style="width: 5rem; margin-left: 0.5rem; padding: 0.35rem"
+              />
+              <p id="qty-error" class="field-error" role="alert" hidden>
+                Enter a valid quantity between 1 and 20.
+              </p>
+            </div>
+
             <button class="button button-primary add-button" type="submit">
               Add to demo bag <span aria-hidden="true">↗</span>
             </button>
           </form>
-          <p class="demo-disclaimer">
-            A classroom interaction, using fictional product data. No order,
-            payment, or personal information is collected.
-          </p>
+
           <dl class="product-facts">
             <div>
-              <dt>Color</dt>
-              <dd>White</dd>
+              <dt>Fabric</dt>
+              <dd>100% Cotton · 210 GSM</dd>
             </div>
             <div>
-              <dt>Brand identity</dt>
-              <dd>Pixis / provisional</dd>
+              <dt>Fit</dt>
+              <dd>Relaxed unisex</dd>
             </div>
             <div>
               <dt>Artwork</dt>
@@ -222,7 +174,7 @@
         aria-labelledby="bag-title"
       >
         <div>
-          <p class="eyebrow">A small working interaction</p>
+          <p class="eyebrow">Demo bag &amp; checkout</p>
           <h2 id="bag-title">Your demo bag.</h2>
         </div>
         <div class="bag-details">
@@ -236,36 +188,57 @@
             Your demo bag is empty. Choose a size to try it.
           </p>
           <ul id="bag-items" class="bag-items"></ul>
+          <p id="bag-total"><strong>Total: $0.00 USD</strong></p>
           <button id="clear-bag" class="text-button" type="button" disabled>
             Empty demo bag
           </button>
-          <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
-          </p>
-        </div>
-      </section>
 
-      <section class="starter-next wrap" aria-labelledby="next-title">
-        <p class="eyebrow">A small detail, a calmer whole</p>
-        <h2 id="next-title">
-          Easygoing at a glance.<br />A little unexpected.
-        </h2>
-        <div>
-          <p>
-            Pixis is a working brand direction for one white T-shirt. Explore
-            its colors, type, logo, and voice in the
-            <a href="styleguide.html">live style guide</a>.
-          </p>
-          <a class="button button-secondary" href="styleguide.html"
-            >Explore the guide <span aria-hidden="true">↗</span></a
-          >
+          <hr style="margin: 1.5rem 0" />
+
+          <h3>Demo Checkout (Fake Data Only)</h3>
+          <form id="checkout-form" novalidate>
+            <div style="margin-bottom: 0.75rem">
+              <label for="demo-name">Fake Name</label><br />
+              <input
+                id="demo-name"
+                type="text"
+                placeholder="Maya Lin"
+                style="padding: 0.4rem; width: 100%; max-width: 20rem"
+              />
+            </div>
+            <div style="margin-bottom: 0.75rem">
+              <label for="demo-email">Fake Email</label><br />
+              <input
+                id="demo-email"
+                type="email"
+                placeholder="maya@example.edu"
+                style="padding: 0.4rem; width: 100%; max-width: 20rem"
+              />
+            </div>
+            <p id="checkout-error" class="field-error" role="alert" hidden></p>
+            <button class="button button-primary" type="submit">
+              Place Demo Order <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <p
+            id="checkout-success"
+            class="bag-message"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></p>
+
+          <hr style="margin: 1.5rem 0" />
+
+          <h3>Order History (Saved Across Reloads)</h3>
+          <ul id="order-history-list" class="bag-items"></ul>
         </div>
       </section>
     </main>
 
     <footer class="site-footer wrap">
-      <p>Pixis <span class="footer-separator"> / </span> Concept artwork</p>
-      <p class="footer-tagline">Fictional demo. No order or payment.</p>
+      <p>Pixis <span class="footer-separator"> / </span> Version A</p>
+      <p class="footer-tagline">Fictional demo. No real payment collected.</p>
       <a href="https://github.com/victoriap537/is117-brand-project#readme"
         >Project README <span aria-hidden="true">↗</span></a
       >
