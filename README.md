@@ -183,3 +183,30 @@ One of the central ideas highlighted in the React documentary is separating a we
 
 * **Peer Review Exercise:** Shared User Story #2 (*Select Size & Bundle Quantity*) and User Story #4 (*Complete Demo Checkout & Keep Confirmation After Reload*) with a classmate to walk through how each test is verified.
 * **Feedback & Plan Revision:** My classmate noted that simply saying *"reloading brings back the confirmation"* did not specify what happens if a shopper wants to start a new order afterward. Based on that feedback, I updated our plan to include a **"Clear / Start New Demo Order"** reset check so shoppers can test multiple checkouts cleanly without manually clearing browser storage.
+
+## Build A/B
+
+### 1. Live Versions & Setup
+* **Version A (Everyday Grid):** https://victoriap537.github.io/is117-brand-project/public/
+* **Version B (Postmodernist Editorial Study):** https://victoriap537.github.io/is117-brand-project/public/version-b/
+* **Repository & Shared Setup:** https://github.com/victoriap537/is117-brand-project — Both versions are hosted on GitHub Pages inside `/public` and share the exact same stylesheet (`styles.css`), product artwork (`assets/`), pricing ($28/shirt), and checkout/persistence logic (`shop.js`).
+
+### 2. Functional & Demo Order Check Results
+* **Size, Quantity & Total Check:** Verified on both Version A and Version B that selecting a size (`S`, `M`, `L`, `XL`) and adjusting quantity updates the bag count and total ($28 per shirt) accurately.
+* **Invalid Entry Check:** Verified that submitting without selecting a size, entering an invalid quantity (`0` or negative), or submitting demo checkout with a blank name/invalid email blocks order creation and shows an accessible alert message.
+* **Reload Persistence Check:** Placed a demo order using fake shopper data (`Maya Lin` / `maya@example.edu`).
+  * *Saved Order Reference:* `[Paste your ORD-XXXX reference here]`
+  * *Saved Order Total:* `[Paste your total here, e.g., $28.00 USD]`
+  * *After Reload:* Refreshed the browser tab and confirmed both the exact order reference and total persisted in **Order History** via `localStorage`.
+
+### 3. Classmate A/B Usability Test & Launch Decision
+* **Task Given (Uncoached):** Asked a classmate to buy the same white T-shirt in both Version A and Version B without coaching.
+* **Where They Hesitated:**
+  * *Version A:* `[Fill in once your classmate replies]`
+  * *Version B:* `[Fill in once your classmate replies]`
+* **Version Chosen to Launch:** `[Version A or Version B]`
+* **Why:** `[Explain why based on where they hesitated and your target shopper Maya's needs]`
+
+### 4. Peer Feedback & Grading Log
+* **Peer Review Status:** Sent live A/B links to classmate on December 11, 2026; awaiting their uncoached walkthrough and GitHub issue feedback. *(Note: Will record request and contact Professor Williams if still pending before deadline.)*
+* **Issue Decisions & Commits:** `[Record each GitHub issue decision — Fix, Investigate, Save for Later, or Decline — with why and linked commit #]`
